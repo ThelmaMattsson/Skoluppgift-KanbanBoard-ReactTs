@@ -67,7 +67,7 @@ const KanbanPage = () => {
                     ): null}
                 </DragOverlay>
             </DndContext>
-            <form onSubmit={handleSubmit} className="mt-8 flex flex-col sm:flex-row items-center gap-4">
+            <form onSubmit={handleSubmit} className="mt-8 flex flex-col sm:flex-row justify-center gap-4">
                 <input
                     type="text"
                     placeholder="Titel"
